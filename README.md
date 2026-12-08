@@ -45,6 +45,17 @@ Added from Elias's analysis:
 
 ## Run
 
+Create the project environment from this repository:
+
+```bash
+./setup_env.sh
+source .venv/bin/activate
+```
+
+The setup uses Python 3.13.3 as specified in `.python-version`. If this Python
+version is not installed, `uv` downloads it automatically before creating
+`.venv`. The local environment is excluded from Git.
+
 The bundled data directory `data/pancan/` is used by default. From this folder:
 
 ```bash

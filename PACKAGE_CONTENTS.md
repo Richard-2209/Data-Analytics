@@ -17,7 +17,8 @@ intentionally excluded.
 ## Reproduce
 
 ```bash
-python3 -m pip install -r requirements.txt
+./setup_env.sh
+source .venv/bin/activate
 python3 analysis.py --mode full --output-dir results_reproduced
 ```
 
