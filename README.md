@@ -99,8 +99,7 @@ python3 analysis.py \
 - `pca_cancer_types_standardized.png`
 - `pca_scree_plot.png`
 - `expression_value_distribution.png`
-- `decision_tree_depth3.png`
-- `decision_tree_depth2_presentation.png`
+- `decision_tree_depth4_exact.png` / `.pdf`
 - `performance_vs_gene_count.png`
 - `cv_summary.csv`
 - `all_gene_rf_fold_metrics.csv`
