@@ -10,8 +10,8 @@ stable gene set is sufficient to distinguish the five cancer types in the UCI
 > Can a Random Forest identify a small and stable subset of genes that is
 > sufficient to distinguish five cancer types?
 
-Three leakage-safe selection strategies are compared: random-forest importance,
-ANOVA F statistics, and L1-logistic coefficients. The main result is a curve of
+Two leakage-safe selection strategies are compared: random-forest importance
+and, as a linear comparison, L1-logistic coefficients. The main result is a curve of
 cross-validated Macro-F1 against the number of selected genes. An additional
 all-gene random forest provides an OOB and impurity-importance benchmark.
 
@@ -39,7 +39,6 @@ Added from Elias's analysis:
 - expression-distribution and variance diagnostics;
 - centred, unscaled PCA as the primary RNA-Seq exploration, with standardized
   PCA as a sensitivity view;
-- ANOVA + random forest as a third selector/model combination;
 - an all-gene random-forest baseline with OOB accuracy and fold-wise impurity
   stability.
 
@@ -108,7 +107,6 @@ python3 analysis.py \
 - `all_gene_rf_impurity_importance.csv`
 - `gene_selection_stability_k50.csv`
 - `stable_gene_overlap_k50.csv`
-- `stable_gene_overlap_all_selectors_k50.csv`
 - `rf_top_permutation_importance.png`
 - `rf_top_permutation_importance_log_loss.png`
 - normalized out-of-fold confusion matrices
@@ -116,12 +114,8 @@ python3 analysis.py \
 ## Final full-run result (seed 555)
 
 - Random forest, 50 genes: Macro-F1 `0.9958`.
-- ANOVA + random forest, 50 genes: Macro-F1 `0.9938`.
 - L1 logistic, 50 genes: Macro-F1 `0.9990`.
 - All-gene random forest: Macro-F1 `0.9958`, mean OOB accuracy `0.9953`.
-- Seven genes are selected in at least three of five folds by all three
-  selectors: `gene_15894`, `gene_15895`, `gene_15898`, `gene_220`,
-  `gene_7238`, `gene_7964`, and `gene_9175`.
 
 ## Final presentation
 
